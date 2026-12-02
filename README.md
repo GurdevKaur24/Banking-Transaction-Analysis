@@ -1,4 +1,4 @@
-# 🏦 Banking Transaction Pattern Analysis
+# Banking Transaction Pattern Analysis
 
 A data analytics training project that studies **customer spending patterns** and **fraud trends** in banking transactions, with an interactive **Streamlit dashboard**.
 
